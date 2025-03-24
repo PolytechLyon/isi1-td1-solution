@@ -1,9 +1,7 @@
-<script setup lang="ts">
-import AppTodoListView from "./components/AppTodoListView.vue";
-</script>
+<script setup lang="ts"></script>
 
 <template>
-<app-todo-list-view />
+  <router-view />
 </template>
 
 <style scoped>

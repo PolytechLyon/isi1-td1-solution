@@ -8,7 +8,8 @@ const { editedItem } = useTodoList();
 </script>
 
 <template>
-  <h1>Todo List</h1>
+  <h1>Editable Todo List</h1>
+  <router-link to="/printable">Printable list</router-link>
   <app-todo-items-list/>
   <app-create-todo-item />
   <app-edit-todo-item v-if="editedItem"/>
